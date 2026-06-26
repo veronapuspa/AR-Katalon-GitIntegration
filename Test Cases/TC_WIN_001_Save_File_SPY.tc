@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>test case for save file - spy</description>
+   <name>TC_WIN_001_Save_File_SPY</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9be476e1-0110-47f0-9f22-ec14a2dce26b</testCaseGuid>
+</TestCaseEntity>

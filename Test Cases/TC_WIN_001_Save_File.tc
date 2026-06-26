@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>test case for save file</description>
+   <name>TC_WIN_001_Save_File</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>466412f3-80bb-4535-9c6c-3083e763b8f3</testCaseGuid>
+</TestCaseEntity>
